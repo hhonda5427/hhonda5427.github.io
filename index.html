@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技師の道具箱</title>
+  <meta name="description" content="病院に勤務する診療放射線技師「ほんだ」が、現場の困りごとを解決するために作ったソフトを紹介するサイトです。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M12 9V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <rect x="4" y="9" width="24" height="17" rx="3" fill="currentColor"/>
+          <rect x="4" y="15.5" width="24" height="2" class="brand-mark-line"/>
+          <rect x="14" y="13.5" width="4" height="6" rx="1" class="brand-mark-line"/>
+        </svg>
+        <span>技師の道具箱</span>
+      </a>
+      <nav class="nav" aria-label="ページ内の移動">
+        <a href="#profile">プロフィール</a>
+        <a href="#works">制作物</a>
+        <a href="#contact">問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="hero-kicker">診療放射線技師がつくる業務用ソフト</p>
+        <h1>現場で要る道具を、<br>現場の技師がつくる。</h1>
+        <p class="hero-lead">
+          「技師の道具箱」は、病院で働く診療放射線技師が、
+          日々の業務の手間を減らすために作ったソフトを紹介するサイトです。
+        </p>
+      </div>
+    </section>
+
+    <section id="profile" class="section">
+      <div class="wrap">
+        <h2>プロフィール</h2>
+        <div class="profile">
+          <div class="avatar" aria-hidden="true">ほ</div>
+          <div>
+            <p class="profile-name">ほんだ</p>
+            <p class="profile-role">診療放射線技師</p>
+            <p>
+              病院に勤務しています。勤務表づくりや日々の業務の割り振りなど、
+              手作業で時間がかかっていた仕事を、自分でソフトにして楽にする取り組みを続けています。
+            </p>
+            <p>
+              使う人がすぐ隣にいるので、「実際に毎日使えること」をいちばん大事にしています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section">
+      <div class="wrap">
+        <h2>制作物</h2>
+        <article class="work">
+          <div class="work-head">
+            <h3>勤務表作成アプリ</h3>
+            <span class="badge">紹介ページ準備中</span>
+          </div>
+          <p>
+            部署の勤務表を、ブラウザで作成・共有するためのアプリです。
+            表計算ソフトやデータベースソフトでの手作業を置き換えるために作りました。
+          </p>
+          <ul class="work-points">
+            <li>夜勤と休日を自動で割り振り、手直しして仕上げる</li>
+            <li>休日の希望や各種申請を、画面上で出して承認する</li>
+            <li>その日の業務の割り当てをタイムテーブルで確認する</li>
+            <li>勤務回数・業務時間・残業を期間ごとに集計する</li>
+          </ul>
+          <ul class="tags" aria-label="使っている技術">
+            <li>Python</li>
+            <li>Django</li>
+            <li>Vue.js</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap">
+        <h2>問い合わせ</h2>
+        <p>
+          ご質問やご感想は、GitHub のプロフィールからご連絡ください。
+        </p>
+        <p>
+          <a class="button" href="https://github.com/hhonda5427" rel="noopener">GitHub のプロフィールを開く</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 ほんだ ／ 技師の道具箱</p>
+    </div>
+  </footer>
+</body>
+</html>
