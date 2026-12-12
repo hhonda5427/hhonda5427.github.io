@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>勤務表作成アプリ｜技師の道具箱</title>
+  <meta name="description" content="病院の部署の勤務表を、ブラウザで作成・共有するアプリの紹介です。夜勤と休日の自動作成、休日の希望と承認、タイムテーブル、勤務実績の集計ができます。">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M12 9V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <rect x="4" y="9" width="24" height="17" rx="3" fill="currentColor"/>
+          <rect x="4" y="15.5" width="24" height="2" class="brand-mark-line"/>
+          <rect x="14" y="13.5" width="4" height="6" rx="1" class="brand-mark-line"/>
+        </svg>
+        <span>技師の道具箱</span>
+      </a>
+      <nav class="nav" aria-label="ページ内の移動">
+        <a href="#problems">困りごと</a>
+        <a href="#features">できること</a>
+        <a href="#tech">仕組み</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="hero-kicker">制作物 ／ 勤務表作成アプリ</p>
+        <h1>勤務表づくりを、<br>手作業から画面の上へ。</h1>
+        <p class="hero-lead">
+          病院の部署の勤務表を、ブラウザで作成・共有するためのアプリです。
+          希望を集める、夜勤と休日を割り振る、当日の業務を配置する、実績を数える。
+          別々の表で行っていた仕事を、ひとつにまとめました。
+        </p>
+      </div>
+    </section>
+
+    <section id="problems" class="section">
+      <div class="wrap">
+        <h2>こんな困りごとから作りました</h2>
+        <ul class="problems">
+          <li>
+            <strong>希望の転記</strong>
+            <span>休日の希望を紙やメモで集め、勤務表に書き写す手間がかかる。</span>
+          </li>
+          <li>
+            <strong>回数の数え直し</strong>
+            <span>夜勤や休日の回数が偏らないよう、組み直すたびに手で数えている。</span>
+          </li>
+          <li>
+            <strong>表がばらばら</strong>
+            <span>月の勤務表、当日の業務配置、実績の集計が別々の表になっている。</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="wrap">
+        <h2>できること</h2>
+        <p class="note">
+          以下の図は説明用に描いた画面のイメージです。実際の画面とは細部が異なります。
+          名前などのデータはすべて架空のものです。
+        </p>
+
+        <article class="feature">
+          <p class="feature-no">01</p>
+          <h3>夜勤と休日を自動で割り振る</h3>
+          <p>
+            必要な人数、勤務の続き方の決まり、各自の希望をもとに、夜勤と休日の案を自動で作ります。
+            案は画面上で手直しでき、気に入らなければ作成前の状態に戻せます。
+          </p>
+          <figure class="mock">
+            <div class="mock-bar"><span>勤務表　2027年1月</span><span class="mock-chip">自動作成</span></div>
+            <div class="mock-scroll">
+              <table class="grid">
+                <thead>
+                  <tr><th></th><th>1<small>金</small></th><th>2<small>土</small></th><th>3<small>日</small></th><th>4<small>月</small></th><th>5<small>火</small></th><th>6<small>水</small></th><th>7<small>木</small></th><th>8<small>金</small></th><th>9<small>土</small></th><th>10<small>日</small></th></tr>
+                </thead>
+                <tbody>
+                  <tr><th>スタッフ A</th><td class="c-off">休</td><td class="c-off">休</td><td class="c-night">夜</td><td class="c-after">明</td><td class="c-off">休</td><td>日</td><td>日</td><td>日</td><td class="c-off">休</td><td class="c-off">休</td></tr>
+                  <tr><th>スタッフ B</th><td class="c-night">夜</td><td class="c-after">明</td><td class="c-off">休</td><td>日</td><td>日</td><td>日</td><td class="c-paid">有</td><td>日</td><td class="c-off">休</td><td class="c-night">夜</td></tr>
+                  <tr><th>スタッフ C</th><td class="c-off">休</td><td class="c-night">夜</td><td class="c-after">明</td><td class="c-off">休</td><td>日</td><td>日</td><td>日</td><td class="c-night">夜</td><td class="c-after">明</td><td class="c-off">休</td></tr>
+                  <tr><th>スタッフ D</th><td class="c-off">休</td><td class="c-off">休</td><td class="c-off">休</td><td>日</td><td class="c-night">夜</td><td class="c-after">明</td><td class="c-off">休</td><td>日</td><td class="c-night">夜</td><td class="c-after">明</td></tr>
+                  <tr><th>スタッフ E</th><td class="c-off">休</td><td class="c-off">休</td><td class="c-off">休</td><td>日</td><td>日</td><td class="c-night">夜</td><td class="c-after">明</td><td class="c-off">休</td><td class="c-off">休</td><td class="c-off">休</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figcaption>日＝日勤　夜＝夜勤　明＝夜勤明け　休＝休日　有＝有給休暇</figcaption>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <p class="feature-no">02</p>
+          <h3>休日の希望と申請を、画面で出して承認する</h3>
+          <p>
+            スタッフは自分の端末から休日の希望や休暇の申請を出します。
+            承認は一次と最終の 2 段階で、承認された内容はそのまま勤務表に反映されます。書き写す作業はありません。
+          </p>
+          <figure class="mock">
+            <ol class="flow">
+              <li><strong>本人</strong><span>希望・申請を出す</span></li>
+              <li><strong>一次承認者</strong><span>内容を確かめる</span></li>
+              <li><strong>最終承認者</strong><span>承認または却下</span></li>
+              <li><strong>勤務表</strong><span>自動で反映</span></li>
+            </ol>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <p class="feature-no">03</p>
+          <h3>当日の業務の配置をタイムテーブルで見る</h3>
+          <p>
+            その日に出勤している人を、時間帯ごとの業務に割り当てます。
+            帯を引っぱって時間を変えられるので、急な変更にもその場で対応できます。
+          </p>
+          <figure class="mock">
+            <div class="mock-bar"><span>タイムテーブル　1月6日（水）</span></div>
+            <div class="mock-scroll">
+              <div class="gantt">
+                <div class="gantt-hours"><span></span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span></div>
+                <div class="gantt-row"><span class="gantt-name">スタッフ A</span><i class="bar b1" style="grid-column: 2 / 6">一般撮影</i><i class="bar b2" style="grid-column: 7 / 10">CT</i></div>
+                <div class="gantt-row"><span class="gantt-name">スタッフ B</span><i class="bar b2" style="grid-column: 2 / 5">CT</i><i class="bar b3" style="grid-column: 6 / 10">MRI</i></div>
+                <div class="gantt-row"><span class="gantt-name">スタッフ C</span><i class="bar b3" style="grid-column: 2 / 6">MRI</i><i class="bar b1" style="grid-column: 7 / 10">一般撮影</i></div>
+                <div class="gantt-row"><span class="gantt-name">スタッフ D</span><i class="bar b4" style="grid-column: 2 / 10">透視・血管撮影</i></div>
+              </div>
+            </div>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <p class="feature-no">04</p>
+          <h3>勤務回数・業務時間・残業を集計する</h3>
+          <p>
+            期間を指定すると、スタッフごとの勤務回数、業務ごとの時間、残業をまとめて表示します。
+            結果は CSV で取り出せます。
+          </p>
+          <figure class="mock">
+            <div class="mock-bar"><span>勤務実績　2027年1月</span><span class="mock-chip">CSV</span></div>
+            <div class="mock-scroll">
+              <table class="grid grid-sum">
+                <thead>
+                  <tr><th></th><th>日勤</th><th>夜勤</th><th>休日</th><th>有給</th><th>残業</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th>スタッフ A</th><td>15</td><td>4</td><td>9</td><td>1</td><td>3.5 h</td></tr>
+                  <tr><th>スタッフ B</th><td>14</td><td>4</td><td>9</td><td>2</td><td>1.0 h</td></tr>
+                  <tr><th>スタッフ C</th><td>15</td><td>5</td><td>9</td><td>0</td><td>2.0 h</td></tr>
+                  <tr><th>スタッフ D</th><td>16</td><td>4</td><td>9</td><td>0</td><td>0.5 h</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <p class="feature-no">05</p>
+          <h3>そのほか</h3>
+          <ul class="work-points">
+            <li>役割ごとに、見られる画面と行える操作を分けられます。</li>
+            <li>スキルの習熟度を登録し、任せられる業務だけを割り当てられます。</li>
+            <li>曜日や日付ごとに、必要な人数を決めて過不足を確かめられます。</li>
+            <li>誰がいつ何を変えたかを、操作の記録で確かめられます。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="tech" class="section">
+      <div class="wrap">
+        <h2>仕組み</h2>
+        <p>
+          利用者の端末には何もインストールしません。ブラウザで開いて使います。
+        </p>
+        <dl class="spec">
+          <div><dt>画面</dt><dd>Vue 3 ／ Vite</dd></div>
+          <div><dt>サーバー</dt><dd>Python ／ Django ／ Django REST Framework</dd></div>
+          <div><dt>データベース</dt><dd>PostgreSQL</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <p><a class="button" href="../index.html">技師の道具箱のトップへ</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 ほんだ ／ 技師の道具箱</p>
+    </div>
+  </footer>
+</body>
+</html>

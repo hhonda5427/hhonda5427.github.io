@@ -286,3 +286,289 @@ a {
     padding: 20px;
   }
 }
+
+/* 制作物から紹介ページへのリンク */
+.section p.work-link {
+  margin: 20px 0 0;
+}
+
+/* 紹介ページ */
+.note {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.problems {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.problems li {
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.problems strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.problems span {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  display: block;
+}
+
+.feature {
+  margin-top: 56px;
+}
+
+.feature-no {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.section p.feature-no {
+  margin-bottom: 4px;
+}
+
+.feature h3 {
+  margin: 0 0 12px;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* 画面のイメージ */
+.mock {
+  margin: 24px 0 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.mock-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 700;
+}
+
+.mock-chip {
+  padding: 2px 12px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 12px;
+}
+
+.mock-scroll {
+  overflow-x: auto;
+  padding: 16px;
+}
+
+.mock figcaption {
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.grid {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.grid th,
+.grid td {
+  padding: 7px 4px;
+  border: 1px solid var(--line);
+}
+
+.grid thead th {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.grid thead small {
+  display: block;
+  font-size: 10px;
+}
+
+.grid tbody th {
+  padding: 7px 12px;
+  text-align: left;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.grid-sum {
+  min-width: 420px;
+}
+
+.grid-sum td {
+  font-variant-numeric: tabular-nums;
+}
+
+.c-night {
+  background: color-mix(in srgb, #5566d6 26%, transparent);
+  font-weight: 700;
+}
+
+.c-after {
+  background: color-mix(in srgb, #5566d6 10%, transparent);
+}
+
+.c-off {
+  background: color-mix(in srgb, #d9668a 16%, transparent);
+}
+
+.c-paid {
+  background: color-mix(in srgb, #3f9b62 22%, transparent);
+}
+
+.flow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin: 0;
+  padding: 20px 16px;
+  list-style: none;
+}
+
+.flow li {
+  position: relative;
+  padding: 14px 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.flow li:last-child {
+  background: var(--accent-soft);
+  border-color: transparent;
+}
+
+.flow li + li::before {
+  content: "→";
+  position: absolute;
+  left: -22px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.flow strong,
+.flow span {
+  display: block;
+}
+
+.flow span {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.gantt {
+  min-width: 520px;
+}
+
+.gantt-hours,
+.gantt-row {
+  display: grid;
+  grid-template-columns: 84px repeat(8, 1fr);
+  align-items: center;
+}
+
+.gantt-hours {
+  color: var(--muted);
+  font-size: 11px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.gantt-row {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.gantt-name {
+  white-space: nowrap;
+}
+
+.bar {
+  margin: 0 2px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-style: normal;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.b1 { background: color-mix(in srgb, #0f8a8a 26%, transparent); }
+.b2 { background: color-mix(in srgb, #5566d6 26%, transparent); }
+.b3 { background: color-mix(in srgb, #d08a2c 30%, transparent); }
+.b4 { background: color-mix(in srgb, #b65aa8 24%, transparent); }
+
+.spec {
+  margin: 20px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.spec div {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.spec dt {
+  flex: none;
+  width: 7em;
+  color: var(--muted);
+}
+
+.spec dd {
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .problems {
+    grid-template-columns: 1fr;
+  }
+
+  .flow {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .flow li + li::before {
+    content: "↓";
+    left: 50%;
+    top: -24px;
+    transform: translateX(-50%);
+  }
+
+  .feature {
+    margin-top: 44px;
+  }
+}
